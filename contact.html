@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Contact Me</h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="contact.html" class="active">Contact Me</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <form id="contactForm">
+        <label>Full Name <input type="text" id="fullName" required></label>
+        <label>Email <input type="email" id="email" required></label>
+        <label>Country <input type="text" id="country" required></label>
+        <label>Comments <textarea id="comments" required></textarea></label>
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container">
+    <small>© <span id="year"></span> Your Full Name</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

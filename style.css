@@ -1,0 +1,10 @@
+body {font-family: Arial; background: #f7f7fb; margin: 0;}
+.container {width: 90%; max-width: 900px; margin: auto;}
+.nav a {margin-right: 10px; text-decoration: none; color: #333;}
+.nav a.active {font-weight: bold; color: blue;}
+.card {background: #fff; padding: 20px; margin: 15px 0; border-radius: 10px;}
+.btn {background: #eef; padding: 10px; text-decoration: none; border-radius: 5px;}
+table {width: 100%; border-collapse: collapse;}
+th, td {padding: 8px; border-bottom: 1px solid #ddd;}
+.profile {width: 150px; border-radius: 50%; margin-right: 20px;}
+.about {display: flex; align-items: center;}
